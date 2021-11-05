@@ -1,4 +1,4 @@
-#Background#
+# Background
 The Pynapple: a minimalist and versatile package for neuronal data analysis. 
 
 Too many existing packages assume too much about how the data are structured. 
