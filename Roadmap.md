@@ -1,5 +1,7 @@
-# Background
+# Spirit
 The Pynapple: a minimalist and versatile package for neuronal data analysis. 
+
+Analyzing data should be like telling a story. It should be easy to write and easy to read for anyone else. There shouldn't be any complicated piece of code to do standard and common things. We believe that the number of operations that are actually needed in neuronal data analysis is quite limited, and that any "high-level" processing can be built from a core of low-level functions.
 
 First and foremost, we need object oriented programming. 
 
