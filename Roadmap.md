@@ -1,10 +1,10 @@
 # Background
 The Pynapple: a minimalist and versatile package for neuronal data analysis. 
 
-Too many existing packages assume too much about how the data are structured. 
-First, we need object oriented programing
-Then, the package is built around a "core" level of objects that represent time series, associated or not with data points (e.g. spike times or EEG);
-objects that represent time intervals. This could be trials, brain states, time bins. It does not matter. 
+First and foremost, we need object oriented programming. 
+
+The package is built around a "core" level of objects that represent time series, associated or not with data points (e.g. spike times or EEG) and
+time intervals (e.g. trials, brain states, time bins. It does not matter)
 
 The package contains a set of wrappers to easily load and write data.
 
