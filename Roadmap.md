@@ -24,7 +24,9 @@ Specifically, here is a list of existing and planned attributes to the core obje
 This object contains data and associated times. Typically: EEG, position, etc.
 
 Tsd.times(): return times
+
 Tsd.data(): return data
+
 Tsd.realign(tsd2): align times of Tsd to the times of Tsd2
 
 Tsd.timeInterval() (**TODO**): the time interval support of the tsd.
@@ -35,6 +37,9 @@ A children of the Tsd class, with no data. Think: spike times.
 ## _**IntervalSet**_ (is)
 
 One or several non-overlapping time intervals. Think: trials, brain states, boundaries of particular physiological events (e.g. hippocampal ripples), etc. 
+
 is.tot_length(): return the total duration of the interval.
+
 is.intersect(is2): restrict the intervalset to the intersection with is2 (an intervalset of a tuple of intervalsets)
+
 is.union(is2): the union of is and is2.
