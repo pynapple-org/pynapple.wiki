@@ -64,4 +64,7 @@ returns the tuning curve _tc_ and the occupancy map _occ_ of the timeseries _ts_
 
 ## MakeQfromS  (**TODO**,do we keep this name??)
 
-Returns the binned spike trainmatrix
+Returns the binned spike train matrix
+
+# The _**wrappers**_
+
