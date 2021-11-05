@@ -13,7 +13,7 @@ Last, the package contains a "process" (i.e. 2nd) analysis level: functions that
 # History
 It seems that everything started with A David Redish, during his postdoc time in Bruce McNaughton Lab (at the time In Tucson, Arizona). The TSToolbox was written in Matlab and the spirit was close to what it is today. Then, Francesco P. Battaglia greatly expanded the toolbox, stil in Matlab. I (Adrien Peyrache) inherited the toolbox and have used for more than a decade. It was somehow used by others at the Buzsaki Lab. Luyke Sjulson made some big improvements and released the v2 of TSToolbox around 2017. In parallel, Francesco P Battaglia developped _neuroseries_, a Python package that adopted the same formalism as the original TSToolbox, built on Pandas. Guillaume Viejo in the Peyrache Lab quickly adopted it, as well as all PhD students in the lab. It became clear that yet another development was needed. After several discussions, we decided to fork from the original neuroseries - which is still the core of the package - and create Pynapple. 
 
-# The "core" package
+# The "core" level
 
 Time series and intervals need to have a limited set of methods and attributes, such as rate, restrict (to an interval), realign (to times from another time series).
 
@@ -43,3 +43,25 @@ is.tot_length(): return the total duration of the interval.
 is.intersect(is2): restrict the intervalset to the intersection with is2 (an intervalset of a tuple of intervalsets)
 
 is.union(is2): the union of is and is2.
+
+# The _**process**_ level
+
+The core level is, in fact, quite universal and could be used for many things outside neuroscience. What we need is a second level of analyzing functions that are commonly used in systems neuroscience: tuning curves, cross-correlations, etc. These functions are generic, and are called by user=defined functions. For example, someone who wants to compute place fields will create a script that will call the process level tuning2D with project-specific parameters (bin size, etc.) and will then apply various post-processing filters, such as smoothing.
+
+## tuning1D (**TODO**)
+
+tc, occ = ap.tuning1D(ts,signal,is,bin) 
+
+returns the tuning curve _tc_ and the occupancy map _occ_ of the timeseries _ts_ relative to 1-d feature _signal_, on intervalset is with binsize _bin_.
+
+## tuning2D (**TODO**)
+
+tc, occ = ap.tuning2D(ts,signal,is,bin) 
+
+returns the tuning curve _tc_ and the occupancy map _occ_ of the timeseries _ts_ relative to 2-d feature _signal_, on intervalset is with binsize _bin_.
+
+## CrossCorr  (**TODO**)
+
+## MakeQfromS  (**TODO**,do we keep this name??)
+
+Returns the binned spike trainmatrix
